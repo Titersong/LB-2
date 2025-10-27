@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.float-img {
+  float: left;
+  margin: 10px;
+  border-radius: 8px;
+}
+
+.fixed-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #2196f3;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.japanese-text {
+  margin: 20px auto;
+  width: fit-content;
+  padding: 15px 25px;
+  line-height: 1.6;
+  text-align: center;
+  font-size: 18px;
+}
+
+.vertical-menu {
+  width: 200px;
+  margin-top: 30px;
+}
+
+.vertical-menu ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.vertical-menu a {
+  display: block;
+  padding: 12px;
+  background-color: #ddd;
+  color: black;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.vertical-menu a.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.vertical-menu a:hover {
+  background-color: #555;
+  color: white;
+}
+
+.jump-btn {
+  display: inline-block;
+  margin: 40px;
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  animation: jump 1.5s infinite;
+}
+
+@keyframes jump {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
