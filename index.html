@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЛР2 — варіант 8</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    p {
+      font-size: 18px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    #special {
+      color: crimson;
+      text-decoration: underline;
+    }
+    .japanese_underline {
+      color: red;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="color: darkblue; text-align: center;">Лабораторна робота №2 — Варіант 8</h1>
+
+  <p>
+    Це цікавий приклад використання CSS: <span class="highlight">秋は寒いと思います</span>   
+  </p>
+
+  <p id="special">
+    Це також цікавий приклад: <span class="highlight">俺はラメンが好きだよ</span> 
+  </p>
+
+  <img src="https://i.pinimg.com/564x/9a/7e/72/9a7e72efd70302ddda0054cb2d86838a.jpg" alt="photo" class="float-img">
+  <p>
+    Властивість <b>float</b> дозволяє розміщувати елементи поруч один з одним.
+    Наприклад, це зображення обтікається текстом. Прибрати обтікання можна за допомогою
+    властивості <b>clear</b>. <br>
+  </p>
+
+  <div class="japanese-text">
+    <h2 style="text-align: center;">日本語の会話</h2>
+    <p style="color: rgb(44, 122, 83)">どうやって行きますか</p>
+    <p><span class="highlight">図書館の人:</span> はい、みどり図書館です。</p>
+    <p><span class="highlight">カリナ:</span> あのう、そちらまで どうやって 行きますか。</p>
+    <p><span class="highlight">図書館の人:</span> 本田駅から 12番の バスに 乗って、図書館前で 降りて ください。<span class="japanese_underline">つ目です</span>。</p>
+    <p><span class="highlight">カリナ:</span> <span class="japanese_underline">3つ目</span>ですね。</p>
+    <p><span class="highlight">図書館の人:</span> ええ。<span class="japanese_underline">降りると</span>、箭に 公園が あります。図書館は公園の中の白い建物です。</p>
+    <p><span class="highlight">カリナ:</span> わかりました。それから 本を <span class="japanese_underline">借りる とき</span>、何か 要りますか。</p>
+    <p><span class="highlight">図書館の人:</span> お名前と ご住所が わかる 物を 持って 来て ください。</p>
+    <p><span class="highlight">カリナ:</span> はい。どうも ありがとう ございました。</p>
+  </div>
+
+  <div style="clear: both;"></div>
+
+  <div class="fixed-box">Закріплений блок</div>
+
+  <nav class="vertical-menu">
+    <ul>
+      <li><a href="#" class="active">Головна</a></li>
+      <li><a href="#">Про нас</a></li>
+      <li><a href="#">Послуги</a></li>
+      <li><a href="#">Контакти</a></li>
+    </ul>
+  </nav>
+
+  <button class="jump-btn">Стрибни!</button>
+
+</body>
+</html>
